@@ -1,0 +1,33 @@
+# Django core
+Django>=4.2,<5.0
+djangorestframework>=3.14,<4.0
+djangorestframework-simplejwt>=5.3,<6.0
+
+# Database
+psycopg2-binary
+
+# Async task queue
+celery
+redis
+
+# Cloud storage
+boto3
+
+# Server
+gunicorn
+
+# CORS
+django-cors-headers
+
+# API docs
+drf-yasg
+
+# Security
+PyJWT
+
+# Dev / Testing
+pytest-django
+factory-boy
+black
+isort
+flake8
